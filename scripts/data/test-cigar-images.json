@@ -198,9 +198,9 @@
   {
     "upc": "712345000029",
     "name": "La Flor Dominicana Andalusian Bull",
-    "url": "https://images.neptunecigar.com/prodimgo/164065_0.jpg",
-    "match": "exact",
-    "source": "https://www.neptunecigar.com/cigar/la-flor-dominicana-andalusian-bull"
+    "url": "https://images.neptunecigar.com/prodimgl/110634_0.jpg",
+    "match": "placeholder (same brand, other cigar)",
+    "source": "https://www.neptunecigar.com/cigars/la-flor-dominicana-coronado"
   },
   {
     "upc": "712345000030",
@@ -254,8 +254,8 @@
   {
     "upc": "712345000037",
     "name": "Tatuaje Cazador Regios",
-    "url": "https://images.neptunecigar.com/prodimgo/232372_0.jpg",
-    "match": "approximate (Tatuaje Black Cazadores)",
+    "url": "https://images.neptunecigar.com/prodimgl/412320_0.jpg",
+    "match": "placeholder (same brand, other cigar)",
     "source": "https://www.neptunecigar.com/cigars/tatuaje-black-cazadores"
   },
   {

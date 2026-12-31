@@ -13,6 +13,7 @@
  *   options: --dry-run (print the plan only), --qr (create store QR codes)
  */
 import 'reflect-metadata';
+import fs from 'fs';
 import path from 'path';
 import { NestFactory } from '@nestjs/core';
 import { getModelToken } from '@nestjs/mongoose';
@@ -196,6 +197,32 @@ function templateRows(): BulkInventoryRowDto[] {
     }));
 }
 
+// Extra test cigars (scripts/data/test-cigars.json, added by cigars:test) are
+// stocked in a "Showcase Humidor": 8 walls x 3 shelves x 6 columns.
+function testCigarRows(): BulkInventoryRowDto[] {
+  const file = path.join(process.cwd(), 'scripts/data/test-cigars.json');
+  if (!fs.existsSync(file)) return [];
+  const list = JSON.parse(fs.readFileSync(file, 'utf8')) as {
+    suggestedRetailPriceEach?: number;
+  }[];
+  const shelves = ['Top Shelf', 'Middle Shelf', 'Bottom Shelf'];
+  return list.map((cigar, i) => {
+    const price = Math.round((cigar.suggestedRetailPriceEach ?? 12) * 2) / 2;
+    const slot = i % 18;
+    return {
+      upc: `712345001${String(i + 1).padStart(3, '0')}`,
+      quantity: 12,
+      price,
+      pricePerBox: Math.round(price * 20),
+      humidor: 'Showcase Humidor',
+      wall: `Wall ${Math.floor(i / 18) + 1}`,
+      shelf: shelves[Math.floor(slot / 6)],
+      shelfRow: 1,
+      shelfColumn: (slot % 6) + 1,
+    };
+  });
+}
+
 function rowsFor(store: Store, all: BulkInventoryRowDto[]) {
   const { share, priceFactor } = store.stock!;
   const round = (n: number) => Math.round(n * 2) / 2;
@@ -228,7 +255,7 @@ async function main() {
     );
   }
 
-  const all = templateRows();
+  const all = [...templateRows(), ...testCigarRows()];
   if (dryRun) {
     for (const s of partners)
       console.log(
