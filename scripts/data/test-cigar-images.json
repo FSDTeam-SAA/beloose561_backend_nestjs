@@ -98,6 +98,13 @@
     "source": "https://www.neptunecigar.com/cigars/hoyo-de-monterrey-epicure-seleccion-no-2"
   },
   {
+    "upc": "712345000015",
+    "name": "Partagas Serie D No. 4",
+    "url": "https://images.neptunecigar.com/prodimgl/105924_0.jpg",
+    "match": "placeholder (same brand, other cigar)",
+    "source": "https://www.neptunecigar.com/cigars/partagas-black-label-bravo"
+  },
+  {
     "upc": "712345000016",
     "name": "Flor de Las Antillas Toro",
     "url": "https://images.neptunecigar.com/prodimgl/112738_0.jpg?dummy=100436493",
@@ -238,6 +245,13 @@
     "source": "https://www.neptunecigar.com/cigars/roma-craft-cromagnon-anthropology"
   },
   {
+    "upc": "712345000036",
+    "name": "Warped Flor del Valle Cristales",
+    "url": "https://images.neptunecigar.com/prodimgl/229122_0.jpg",
+    "match": "placeholder (same brand, other cigar)",
+    "source": "https://www.neptunecigar.com/cigars/warped-maestro-del-tiempo-5205"
+  },
+  {
     "upc": "712345000037",
     "name": "Tatuaje Cazador Regios",
     "url": "https://images.neptunecigar.com/prodimgo/232372_0.jpg",
@@ -348,6 +362,62 @@
     "url": "https://images.neptunecigar.com/prodimgl/110086_0.jpg?dummy=130050387",
     "match": "exact",
     "source": "https://www.neptunecigar.com/cigars/kristoff-criollo-robusto"
+  },
+  {
+    "upc": "712345000053",
+    "name": "Ramon Allones Specially Selected Robusto",
+    "url": "https://images.neptunecigar.com/prodimgl/216983_0.jpg",
+    "match": "placeholder (other brand)",
+    "source": "https://www.neptunecigar.com/cigars/cohiba-blue-robusto"
+  },
+  {
+    "upc": "712345000054",
+    "name": "Bolivar Royal Coronas",
+    "url": "https://images.neptunecigar.com/prodimgl/105115_0.jpg?dummy=143857673",
+    "match": "placeholder (other brand)",
+    "source": "https://www.neptunecigar.com/cigars/montecristo-no-2"
+  },
+  {
+    "upc": "712345000055",
+    "name": "Trinidad Reyes",
+    "url": "https://images.neptunecigar.com/prodimgl/105405_0.jpg?dummy=115344247",
+    "match": "placeholder (other brand)",
+    "source": "https://www.neptunecigar.com/cigars/romeo-y-julieta-1875-bully"
+  },
+  {
+    "upc": "712345000056",
+    "name": "Cohiba Siglo II",
+    "url": "https://images.neptunecigar.com/prodimgl/104798_0.jpg",
+    "match": "placeholder (same brand, other cigar)",
+    "source": "https://www.neptunecigar.com/cigars/cohiba-black-supremo"
+  },
+  {
+    "upc": "712345000057",
+    "name": "Montecristo No. 4",
+    "url": "https://images.neptunecigar.com/prodimgl/105161_0.jpg",
+    "match": "placeholder (same brand, other cigar)",
+    "source": "https://www.neptunecigar.com/cigars/montecristo-white-no-2"
+  },
+  {
+    "upc": "712345000058",
+    "name": "Partagas Serie P No. 2",
+    "url": "https://images.neptunecigar.com/prodimgl/356642_0.jpg",
+    "match": "placeholder (same brand, other cigar)",
+    "source": "https://www.neptunecigar.com/cigars/partagas-cortado-toro"
+  },
+  {
+    "upc": "712345000059",
+    "name": "H. Upmann Half Corona",
+    "url": "https://images.neptunecigar.com/prodimgl/340804_0.jpg?dummy=110032173",
+    "match": "placeholder (same brand, other cigar)",
+    "source": "https://www.neptunecigar.com/cigars/h-upmann-the-banker-annuity"
+  },
+  {
+    "upc": "712345000060",
+    "name": "Romeo y Julieta Wide Churchill",
+    "url": "https://images.neptunecigar.com/prodimgl/105448_0.jpg",
+    "match": "placeholder (same brand, other cigar)",
+    "source": "https://www.neptunecigar.com/cigars/romeo-y-julieta-reserva-real-robusto"
   },
   {
     "upc": "712345000061",
@@ -522,6 +592,13 @@
     "name": "Camacho Connecticut Robusto",
     "url": "https://images.neptunecigar.com/prodimgl/104853_0.jpg",
     "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/camacho-connecticut-robusto"
+  },
+  {
+    "upc": "712345000086",
+    "name": "Camacho Criollo Toro",
+    "url": "https://images.neptunecigar.com/prodimgl/104853_0.jpg",
+    "match": "placeholder (same brand, other cigar)",
     "source": "https://www.neptunecigar.com/cigars/camacho-connecticut-robusto"
   },
   {
