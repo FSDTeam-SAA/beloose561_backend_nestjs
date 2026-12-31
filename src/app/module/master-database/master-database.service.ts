@@ -81,12 +81,18 @@ export class MasterDatabaseService {
 
     const ops = mappedRows.map((entry) => ({
       updateOne: {
-        filter: {
-          brand: entry.brand,
-          productLine: entry.productLine,
-          strength: entry.strength ?? '',
-          wrapper: entry.wrapper ?? '',
-        },
+        // A UPC identifies one exact cigar. Without one, the name and vitola
+        // keep different sizes of the same line from collapsing into one row.
+        filter: entry.upcCodes.length
+          ? { upcCodes: { $in: entry.upcCodes } }
+          : {
+              brand: entry.brand,
+              productLine: entry.productLine,
+              name: entry.name,
+              vitola: entry.vitola,
+              strength: entry.strength ?? '',
+              wrapper: entry.wrapper ?? '',
+            },
         update: { $setOnInsert: entry },
         upsert: true,
       },

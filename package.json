@@ -26,7 +26,8 @@
     "images:replace-placeholders": "ts-node --transpile-only scripts/replace-placeholder-images.ts",
     "images:test": "ts-node --transpile-only scripts/test-cigar-images.ts",
     "demo:addresses": "ts-node --transpile-only scripts/assign-demo-addresses.ts",
-    "cigars:test": "ts-node --transpile-only scripts/test-cigars.ts"
+    "cigars:test": "ts-node --transpile-only scripts/test-cigars.ts",
+    "template:test": "ts-node --transpile-only -r tsconfig-paths/register scripts/template-test.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.24.0",
