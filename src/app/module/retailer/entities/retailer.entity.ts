@@ -67,6 +67,11 @@ export class Retailer {
   @Prop()
   rejectionReason!: string;
 
+  // False for stores listed on the map that haven't joined Humidor411
+  // (no account, inventory or store QR). Registered retailers are partners.
+  @Prop({ default: true })
+  participating!: boolean;
+
   @Prop({
     enum: ['none', 'monthly', 'yearly'],
     default: 'none',

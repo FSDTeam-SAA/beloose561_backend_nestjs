@@ -143,10 +143,10 @@ describe('Inventory bulk flow', () => {
     });
   });
   it.each([
+    // Unknown humidors, walls and shelves are no longer errors: the import
+    // creates them (see "Auto-provision" in InventoryService), so they are
+    // not listed here.
     [{ upc: 'unknown' }, 'UPC not found'],
-    [{ humidor: 'Wrong' }, 'Humidor not found'],
-    [{ wall: 'Wrong' }, 'Wall not found'],
-    [{ shelf: 'Wrong' }, 'Shelf not found'],
     [{ quantity: -1 }, 'Quantity must'],
     [{ price: -1 }, 'Price must'],
     [{ pricePerBox: -1 }, 'Price per box must'],

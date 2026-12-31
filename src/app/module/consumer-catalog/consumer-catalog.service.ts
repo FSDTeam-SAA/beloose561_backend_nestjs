@@ -78,10 +78,18 @@ export class ConsumerCatalogService {
     const filter: Record<string, unknown> = { status: 'active' };
     const exactMatch = (value: string) =>
       new RegExp(`^${value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`, 'i');
-    for (const field of ['brand', 'strength', 'wrapper', 'size'] as const) {
+    // Whole-word match: "Connecticut" finds "Ecuadorian Connecticut" and
+    // "Nicaragua" finds "Dominican Republic / Nicaragua".
+    const wordMatch = (value: string) =>
+      new RegExp(
+        `\\b${value.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`,
+        'i',
+      );
+    for (const field of ['brand', 'strength', 'size'] as const) {
       if (query[field]) filter[field] = exactMatch(query[field]);
     }
-    if (query.origin) filter.country = exactMatch(query.origin);
+    if (query.wrapper) filter.wrapper = wordMatch(query.wrapper);
+    if (query.origin) filter.country = wordMatch(query.origin);
     if (query.flavor) filter.flavorNotes = exactMatch(query.flavor);
     if (query.smokingTime) {
       const minutes = smokingTimeInMinutes(query.smokingTime);

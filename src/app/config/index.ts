@@ -48,6 +48,14 @@ export default {
   googleMaps: {
     apiKey: process.env.GOOGLE_MAP_API_KEY,
   },
+  anthropic: {
+    // The SDK also reads ANTHROPIC_API_KEY itself; kept here so the
+    // service can report a clear "not configured" error.
+    apiKey: process.env.ANTHROPIC_API_KEY,
+    model: process.env.CIGAR_VISION_MODEL || 'claude-opus-5-5',
+    // Photo scans allowed per user per day.
+    dailyScanLimit: Number(process.env.CIGAR_SCAN_DAILY_LIMIT) || 30,
+  },
   stripe: {
     publicKey: process.env.STRIPE_PUBLISHABLE_KEY,
     secretKey: process.env.STRIPE_SECRET_KEY,

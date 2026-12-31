@@ -1,0 +1,625 @@
+[
+  {
+    "upc": "712345000001",
+    "name": "Montecristo No. 2",
+    "url": "https://images.neptunecigar.com/prodimgl/105115_0.jpg?dummy=143857673",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/montecristo-no-2"
+  },
+  {
+    "upc": "712345000002",
+    "name": "Romeo y Julieta 1875 Bully",
+    "url": "https://images.neptunecigar.com/prodimgl/105405_0.jpg?dummy=115344247",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/romeo-y-julieta-1875-bully"
+  },
+  {
+    "upc": "712345000003",
+    "name": "Cohiba Robusto",
+    "url": "https://images.neptunecigar.com/prodimgl/104785_0.jpg?dummy=113244190",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/cohiba-robusto"
+  },
+  {
+    "upc": "712345000004",
+    "name": "Macanudo Cafe Hyde Park",
+    "url": "https://images.neptunecigar.com/prodimgl/105076_0.jpg?dummy=144351083",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/macanudo-cafe-hyde-park"
+  },
+  {
+    "upc": "712345000005",
+    "name": "My Father Le Bijou 1922",
+    "url": "https://images.neptunecigar.com/prodimgl/407894_0.jpg?dummy=113808683",
+    "match": "approx",
+    "source": "https://www.neptunecigar.com/cigars/my-father-le-bijou-1922-grand-robusto"
+  },
+  {
+    "upc": "712345000006",
+    "name": "Davidoff Signature No. 2",
+    "url": "https://images.neptunecigar.com/prodimgl/219777_0.jpg?dummy=131827373",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/davidoff-signature-no2"
+  },
+  {
+    "upc": "712345000007",
+    "name": "Rocky Patel Decade Robusto",
+    "url": "https://images.neptunecigar.com/prodimgl/107105_0.jpg?dummy=120758230",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/rocky-patel-decade-robusto"
+  },
+  {
+    "upc": "712345000008",
+    "name": "Ashton Classic Magnum",
+    "url": "https://images.neptunecigar.com/prodimgl/107896_0.jpg?dummy=103224407",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/ashton-classic-magnum"
+  },
+  {
+    "upc": "712345000009",
+    "name": "Liga Privada No. 9 Toro",
+    "url": "https://images.neptunecigar.com/prodimgl/107854_0.jpg?dummy=144001990",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/liga-privada-no-9-toro"
+  },
+  {
+    "upc": "712345000010",
+    "name": "Perdomo Reserve 10th Anniversary Champagne",
+    "url": "https://images.neptunecigar.com/prodimgl/106554_0.jpg?dummy=115739747",
+    "match": "approx",
+    "source": "https://www.neptunecigar.com/cigars/perdomo-reserve-champagne-epicure"
+  },
+  {
+    "upc": "712345000011",
+    "name": "Arturo Fuente OpusX Fuente Fuente",
+    "url": "https://images.neptunecigar.com/prodimgl/111124_0.jpg?dummy=125729567",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/arturo-fuente-opus-x-fuente-fuente"
+  },
+  {
+    "upc": "712345000012",
+    "name": "Padron 1964 Anniversary Exclusivo",
+    "url": "https://images.neptunecigar.com/prodimgl/107576_0.jpg?dummy=155853210",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/padron-1964-anniversary-exclusivo"
+  },
+  {
+    "upc": "712345000013",
+    "name": "Oliva Serie V Melanio Figurado",
+    "url": "https://images.neptunecigar.com/prodimgl/112156_0.jpg?dummy=140220253",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/oliva-serie-v-melanio-figurado"
+  },
+  {
+    "upc": "712345000014",
+    "name": "Hoyo de Monterrey Epicure No. 2",
+    "url": "https://images.neptunecigar.com/prodimgl/340635_0.jpg?dummy=135723520",
+    "match": "approx",
+    "source": "https://www.neptunecigar.com/cigars/hoyo-de-monterrey-epicure-seleccion-no-2"
+  },
+  {
+    "upc": "712345000016",
+    "name": "Flor de Las Antillas Toro",
+    "url": "https://images.neptunecigar.com/prodimgl/112738_0.jpg?dummy=100436493",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/flor-de-las-antillas-toro"
+  },
+  {
+    "upc": "712345000017",
+    "name": "Alec Bradley Prensado Churchill",
+    "url": "https://images.neptunecigar.com/prodimgl/111492_0.jpg?dummy=125640673",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/alec-bradley-prensado-churchill"
+  },
+  {
+    "upc": "712345000018",
+    "name": "E.P. Carrillo Pledge Prequel",
+    "url": "https://images.neptunecigar.com/prodimgl/365374_0.jpg?dummy=130344000",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/ep-carrillo-pledge-prequel"
+  },
+  {
+    "upc": "712345000019",
+    "name": "Plasencia Alma Fuerte Generacion V",
+    "url": "https://images.neptunecigar.com/prodimgl/164299_0.jpg?dummy=144511057",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/plasencia-alma-fuerte-generacion-v"
+  },
+  {
+    "upc": "712345000020",
+    "name": "Aging Room Quattro Nicaragua Maestro",
+    "url": "https://images.neptunecigar.com/prodimgl/260344_0.jpg?dummy=093902100",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/aging-room-quattro-nicaragua-maestro"
+  },
+  {
+    "upc": "712345000021",
+    "name": "Arturo Fuente Hemingway Short Story",
+    "url": "https://images.neptunecigar.com/prodimgl/107779_0.jpg?dummy=090916780",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/arturo-fuente-hemingway-short-story"
+  },
+  {
+    "upc": "712345000022",
+    "name": "Padron 1926 Series No. 9",
+    "url": "https://images.neptunecigar.com/prodimgl/110554_0.jpg?dummy=122122737",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/padron-1926-serie-no-9"
+  },
+  {
+    "upc": "712345000023",
+    "name": "Ashton VSG Torpedo",
+    "url": "https://images.neptunecigar.com/prodimgl/108208_0.jpg?dummy=112812183",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/ashton-vsg-torpedo"
+  },
+  {
+    "upc": "712345000024",
+    "name": "Davidoff Winston Churchill Late Hour Churchill",
+    "url": "https://images.neptunecigar.com/prodimgl/218917_0.jpg?dummy=141547140",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/davidoff-winston-churchill-late-hour-churchill"
+  },
+  {
+    "upc": "712345000025",
+    "name": "Liga Privada T52 Toro",
+    "url": "https://images.neptunecigar.com/prodimgl/107851_0.jpg?dummy=111324767",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/liga-privada-t52-toro"
+  },
+  {
+    "upc": "712345000026",
+    "name": "My Father The Judge Grand Robusto",
+    "url": "https://images.neptunecigar.com/prodimgl/407900_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/my-father-the-judge-grand-robusto"
+  },
+  {
+    "upc": "712345000027",
+    "name": "Oliva Serie V Melanio Maduro Robusto",
+    "url": "https://images.neptunecigar.com/prodimgl/163257_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/oliva-serie-v-melanio-maduro-robusto"
+  },
+  {
+    "upc": "712345000028",
+    "name": "Perdomo Habano Bourbon Barrel-Aged Maduro Epicure",
+    "url": "https://images.neptunecigar.com/prodimgl/148785_0.jpg",
+    "match": "approx",
+    "source": "https://www.neptunecigar.com/cigars/perdomo-habano-maduro-epicure"
+  },
+  {
+    "upc": "712345000029",
+    "name": "La Flor Dominicana Andalusian Bull",
+    "url": "https://images.neptunecigar.com/prodimgo/164065_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigar/la-flor-dominicana-andalusian-bull"
+  },
+  {
+    "upc": "712345000030",
+    "name": "Arturo Fuente Don Carlos Belicoso",
+    "url": "https://images.neptunecigar.com/prodimgl/152655_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/arturo-fuente-don-carlos-belicoso"
+  },
+  {
+    "upc": "712345000031",
+    "name": "Padron D\u00e1maso No. 12",
+    "url": "https://images.neptunecigar.com/prodimgl/142763_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/padron-damaso-no-12"
+  },
+  {
+    "upc": "712345000032",
+    "name": "Foundation The Tabernacle Toro",
+    "url": "https://images.neptunecigar.com/prodimgl/224976_0.jpg",
+    "match": "approx",
+    "source": "https://www.neptunecigar.com/cigars/the-tabernacle-lancero"
+  },
+  {
+    "upc": "712345000033",
+    "name": "Dunbarton Sobremesa Cervantes Fino",
+    "url": "https://images.neptunecigar.com/prodimgl/306941_0.jpg",
+    "match": "approx",
+    "source": "https://www.neptunecigar.com/cigars/sobremesa-brulee-robusto"
+  },
+  {
+    "upc": "712345000034",
+    "name": "Crowned Heads Mil D\u00edas Sublime",
+    "url": "https://images.neptunecigar.com/prodimgl/402313_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/crowned-heads-mil-dias-sublime"
+  },
+  {
+    "upc": "712345000035",
+    "name": "RoMa Craft CroMagnon Anthropoid",
+    "url": "https://images.neptunecigar.com/prodimgl/159757_0.jpg",
+    "match": "approx",
+    "source": "https://www.neptunecigar.com/cigars/roma-craft-cromagnon-anthropology"
+  },
+  {
+    "upc": "712345000037",
+    "name": "Tatuaje Cazador Regios",
+    "url": "https://images.neptunecigar.com/prodimgo/232372_0.jpg",
+    "match": "approximate (Tatuaje Black Cazadores)",
+    "source": "https://www.neptunecigar.com/cigars/tatuaje-black-cazadores"
+  },
+  {
+    "upc": "712345000038",
+    "name": "Joya de Nicaragua Anta\u00f1o 1970 Gran Consul",
+    "url": "https://images.neptunecigar.com/prodimgl/112728_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/joya-de-nicaragua-antano-1970-gran-consul"
+  },
+  {
+    "upc": "712345000039",
+    "name": "La Aroma de Cuba Mi Amor Belicoso",
+    "url": "https://images.neptunecigar.com/prodimgl/110575_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/la-aroma-de-cuba-mi-amor-belicoso"
+  },
+  {
+    "upc": "712345000040",
+    "name": "San Cristobal Quintessence Churchill",
+    "url": "https://images.neptunecigar.com/prodimgl/360055_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/san-cristobal-quintessence-churchill"
+  },
+  {
+    "upc": "712345000041",
+    "name": "Undercrown Maduro Corona Viva",
+    "url": "https://images.neptunecigar.com/prodimgl/111879_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/liga-undercrown-maduro-corona-viva"
+  },
+  {
+    "upc": "712345000042",
+    "name": "Romeo y Julieta Reserva Real Robusto",
+    "url": "https://images.neptunecigar.com/prodimgl/105448_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/romeo-y-julieta-reserva-real-robusto"
+  },
+  {
+    "upc": "712345000043",
+    "name": "Montecristo White Series Especial No. 2",
+    "url": "https://images.neptunecigar.com/prodimgl/105161_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/montecristo-white-no-2"
+  },
+  {
+    "upc": "712345000044",
+    "name": "Camacho Corojo Robusto",
+    "url": "https://images.neptunecigar.com/prodimgl/104598_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/camacho-corojo-robusto"
+  },
+  {
+    "upc": "712345000045",
+    "name": "AVO Classic No. 2",
+    "url": "https://images.neptunecigar.com/prodimgl/340428_0.jpg",
+    "match": "approx",
+    "source": "https://www.neptunecigar.com/cigars/avo-classic-maduro-no-2"
+  },
+  {
+    "upc": "712345000046",
+    "name": "CAO Flathead V660 Carb",
+    "url": "https://images.neptunecigar.com/prodimgl/121042_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/cao-flathead-v660-carb"
+  },
+  {
+    "upc": "712345000047",
+    "name": "Alec Bradley Magic Toast Robusto",
+    "url": "https://images.neptunecigar.com/prodimgl/233550_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/alec-bradley-magic-toast-robusto"
+  },
+  {
+    "upc": "712345000048",
+    "name": "Illusione Epernay Le Ferme",
+    "url": "https://images.neptunecigar.com/prodimgl/163921_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/illusione-epernay-le-ferme"
+  },
+  {
+    "upc": "712345000049",
+    "name": "Southern Draw Rose of Sharon Toro",
+    "url": "https://images.neptunecigar.com/prodimgl/229551_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/southern-draw-rose-of-sharon-toro"
+  },
+  {
+    "upc": "712345000050",
+    "name": "Caldwell The King is Dead Premier",
+    "url": "https://images.neptunecigar.com/prodimgl/149430_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/caldwell-the-king-is-dead-premier"
+  },
+  {
+    "upc": "712345000051",
+    "name": "H. Upmann The Banker Annuity",
+    "url": "https://images.neptunecigar.com/prodimgl/340804_0.jpg?dummy=110032173",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/h-upmann-the-banker-annuity"
+  },
+  {
+    "upc": "712345000052",
+    "name": "Kristoff Criollo Robusto",
+    "url": "https://images.neptunecigar.com/prodimgl/110086_0.jpg?dummy=130050387",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/kristoff-criollo-robusto"
+  },
+  {
+    "upc": "712345000061",
+    "name": "ACID Kuba Kuba",
+    "url": "https://images.neptunecigar.com/prodimgl/104473_0.jpg?dummy=115757947",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/acid-kuba-kuba"
+  },
+  {
+    "upc": "712345000062",
+    "name": "Nub Cameroon 460",
+    "url": "https://images.neptunecigar.com/prodimgl/107153_0.jpg?dummy=124341250",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/nub-cameroon-460"
+  },
+  {
+    "upc": "712345000063",
+    "name": "Nub Connecticut 460",
+    "url": "https://images.neptunecigar.com/prodimgl/107156_0.jpg?dummy=121846797",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/nub-connecticut-460"
+  },
+  {
+    "upc": "712345000064",
+    "name": "Rocky Patel Vintage 1990 Robusto",
+    "url": "https://images.neptunecigar.com/prodimgl/105381_0.jpg?dummy=145104027",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/rocky-patel-vintage-1990-robusto"
+  },
+  {
+    "upc": "712345000065",
+    "name": "Rocky Patel The Edge Corojo Toro",
+    "url": "https://images.neptunecigar.com/prodimgl/110414_0.jpg?dummy=131209650",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/rocky-patel-the-edge-corojo-toro"
+  },
+  {
+    "upc": "712345000066",
+    "name": "Perdomo 20th Anniversary Sun Grown Toro",
+    "url": "https://images.neptunecigar.com/prodimgl/112175_0.jpg?dummy=152421787",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/perdomo-20th-anniversary-sun-grown-e656"
+  },
+  {
+    "upc": "712345000067",
+    "name": "Ashton ESG 22-Year Salute",
+    "url": "https://images.neptunecigar.com/prodimgl/132549_0.jpg?dummy=144328697",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/ashton-esg-22-year-salute"
+  },
+  {
+    "upc": "712345000068",
+    "name": "Arturo Fuente Anejo No. 77 Shark",
+    "url": "https://images.neptunecigar.com/prodimgl/111000_0.jpg?dummy=163137900",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/arturo-fuente-anejo-shark-no-77"
+  },
+  {
+    "upc": "712345000069",
+    "name": "Padron Family Reserve No. 45 Maduro",
+    "url": "https://images.neptunecigar.com/prodimgl/108675_0.jpg?dummy=152206273",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/padron-family-reserve-no-45-maduro"
+  },
+  {
+    "upc": "712345000070",
+    "name": "Davidoff Grand Cru No. 2",
+    "url": "https://images.neptunecigar.com/prodimgl/138299_0.jpg?dummy=105110517",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/davidoff-grand-cru-no2"
+  },
+  {
+    "upc": "712345000071",
+    "name": "Davidoff Nicaragua Toro",
+    "url": "https://images.neptunecigar.com/prodimgl/138290_0.jpg?dummy=114152253",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/davidoff-nicaragua-toro"
+  },
+  {
+    "upc": "712345000072",
+    "name": "Dunbarton Mi Querida Ancho Corto",
+    "url": "https://images.neptunecigar.com/prodimgl/225924_0.jpg?dummy=155603420",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/mi-querida-ancho-corto"
+  },
+  {
+    "upc": "712345000073",
+    "name": "RoMa Craft Neanderthal HN",
+    "url": "https://images.neptunecigar.com/prodimgl/157744_0.jpg?dummy=121347570",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/roma-craft-neanderthal-hn"
+  },
+  {
+    "upc": "712345000074",
+    "name": "Foundation Olmec Maduro Toro",
+    "url": "https://images.neptunecigar.com/prodimgl/366712_0.jpg?dummy=110034187",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/foundation-olmec-maduro-toro"
+  },
+  {
+    "upc": "712345000075",
+    "name": "Crowned Heads Jericho Hill LBV",
+    "url": "https://images.neptunecigar.com/prodimgl/145678_0.jpg?dummy=125212220",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/crowned-heads-jericho-hill-lbv"
+  },
+  {
+    "upc": "712345000076",
+    "name": "Warped Maestro del Tiempo 5205",
+    "url": "https://images.neptunecigar.com/prodimgl/229122_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/warped-maestro-del-tiempo-5205"
+  },
+  {
+    "upc": "712345000077",
+    "name": "Herrera Esteli Habano Toro",
+    "url": "https://images.neptunecigar.com/prodimgl/113158_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/herrera-esteli-habano-toro-especial"
+  },
+  {
+    "upc": "712345000078",
+    "name": "Don Pepin Garcia Blue Label Generosos",
+    "url": "https://images.neptunecigar.com/prodimgl/385981_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/don-pepin-garcia-generosos"
+  },
+  {
+    "upc": "712345000079",
+    "name": "Jaime Garcia Reserva Especial Toro",
+    "url": "https://images.neptunecigar.com/prodimgl/138922_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/jaime-garcia-reserva-especial-toro"
+  },
+  {
+    "upc": "712345000080",
+    "name": "La Antiguedad Robusto",
+    "url": "https://images.neptunecigar.com/prodimgl/133462_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/la-antiguedad-robusto"
+  },
+  {
+    "upc": "712345000081",
+    "name": "E.P. Carrillo Encore Majestic",
+    "url": "https://images.neptunecigar.com/prodimgl/365377_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/ep-carrillo-encore-majestic"
+  },
+  {
+    "upc": "712345000082",
+    "name": "E.P. Carrillo La Historia E-III",
+    "url": "https://images.neptunecigar.com/prodimgl/365383_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/ep-carrillo-la-historia-e3"
+  },
+  {
+    "upc": "712345000083",
+    "name": "Plasencia Alma del Fuego Concepcion",
+    "url": "https://images.neptunecigar.com/prodimgl/294872_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/plasencia-alma-del-fuego-concepcion"
+  },
+  {
+    "upc": "712345000084",
+    "name": "Plasencia Reserva Original Corona",
+    "url": "https://images.neptunecigar.com/prodimgl/406417_0.jpg",
+    "match": "approx",
+    "source": "https://www.neptunecigar.com/cigars/plasencia-reserva-original-corona-corta-37-8--48"
+  },
+  {
+    "upc": "712345000085",
+    "name": "Camacho Connecticut Robusto",
+    "url": "https://images.neptunecigar.com/prodimgl/104853_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/camacho-connecticut-robusto"
+  },
+  {
+    "upc": "712345000087",
+    "name": "Joya Silver Corona",
+    "url": "https://images.neptunecigar.com/prodimgl/231165_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/joya-silver-corona"
+  },
+  {
+    "upc": "712345000088",
+    "name": "Punch Clasico Rothschild",
+    "url": "https://images.neptunecigar.com/prodimgl/318416_0.jpg",
+    "match": "approx",
+    "source": "https://www.neptunecigar.com/cigars/punch-natural-rothschild"
+  },
+  {
+    "upc": "712345000089",
+    "name": "Punch Gran Puro Santa Rita",
+    "url": "https://images.neptunecigar.com/prodimgl/105331_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/punch-gran-puro-santa-rita"
+  },
+  {
+    "upc": "712345000090",
+    "name": "Macanudo Inspirado Orange Robusto",
+    "url": "https://images.neptunecigar.com/prodimgl/161457_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/macanudo-inspirado-orange-robusto"
+  },
+  {
+    "upc": "712345000091",
+    "name": "Macanudo Inspirado Black Churchill",
+    "url": "https://images.neptunecigar.com/prodimgl/217450_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/macanudo-inspirado-black-churchill"
+  },
+  {
+    "upc": "712345000092",
+    "name": "Cohiba Black Supremo",
+    "url": "https://images.neptunecigar.com/prodimgl/104798_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/cohiba-black-supremo"
+  },
+  {
+    "upc": "712345000093",
+    "name": "Cohiba Blue Robusto",
+    "url": "https://images.neptunecigar.com/prodimgl/216983_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/cohiba-blue-robusto"
+  },
+  {
+    "upc": "712345000094",
+    "name": "Partagas Black Label Bravo",
+    "url": "https://images.neptunecigar.com/prodimgl/105924_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/partagas-black-label-bravo"
+  },
+  {
+    "upc": "712345000095",
+    "name": "Partagas Cortado Toro",
+    "url": "https://images.neptunecigar.com/prodimgl/356642_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/partagas-cortado-toro"
+  },
+  {
+    "upc": "712345000096",
+    "name": "Rocky Patel Sun Grown Maduro Toro",
+    "url": "https://images.neptunecigar.com/prodimgl/139045_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/rocky-patel-sun-grown-maduro-toro"
+  },
+  {
+    "upc": "712345000097",
+    "name": "Rocky Patel Disciple Robusto",
+    "url": "https://images.neptunecigar.com/prodimgl/356780_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/rocky-patel-disciple-robusto"
+  },
+  {
+    "upc": "712345000098",
+    "name": "Alec Bradley Black Market Toro",
+    "url": "https://images.neptunecigar.com/prodimgl/111468_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/alec-bradley-black-market-toro"
+  },
+  {
+    "upc": "712345000099",
+    "name": "Alec Bradley Gatekeeper Corona Gorda",
+    "url": "https://images.neptunecigar.com/prodimgl/300539_0.jpg",
+    "match": "approx",
+    "source": "https://www.neptunecigar.com/cigars/alec-and-bradley-gatekeeper-corona"
+  },
+  {
+    "upc": "712345000100",
+    "name": "Arturo Fuente Gran Reserva Flor Fina 8-5-8",
+    "url": "https://images.neptunecigar.com/prodimgl/104499_0.jpg",
+    "match": "exact",
+    "source": "https://www.neptunecigar.com/cigars/arturo-fuente-858"
+  }
+]

@@ -20,9 +20,14 @@
     "test:e2e": "jest --config ./test/jest-e2e.json",
     "seed:nearby-partner-shops": "ts-node --transpile-only scripts/seed-nearby-partner-shops.ts",
     "seed:cigar-availability": "ts-node --transpile-only scripts/seed-cigar-availability.ts",
-    "seed:customer-notifications": "ts-node --transpile-only scripts/seed-customer-notifications.ts"
+    "seed:customer-notifications": "ts-node --transpile-only scripts/seed-customer-notifications.ts",
+    "backfill:retailer-locations": "ts-node --transpile-only scripts/backfill-retailer-locations.ts",
+    "seed:south-florida-demo": "ts-node --transpile-only -r tsconfig-paths/register scripts/seed-south-florida-demo.ts",
+    "images:replace-placeholders": "ts-node --transpile-only scripts/replace-placeholder-images.ts",
+    "images:test": "ts-node --transpile-only scripts/test-cigar-images.ts"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0",
     "@nestjs/common": "^11.0.1",
     "@nestjs/config": "^4.0.3",
     "@nestjs/core": "^11.0.1",

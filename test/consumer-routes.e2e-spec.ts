@@ -10,6 +10,7 @@ import { ConsumerCigarController } from '../src/app/module/consumer-cigar/consum
 import { ConsumerCigarService } from '../src/app/module/consumer-cigar/consumer-cigar.service';
 import { ConsumerScanController } from '../src/app/module/consumer-scan/consumer-scan.controller';
 import { ConsumerScanService } from '../src/app/module/consumer-scan/consumer-scan.service';
+import { ScanQuotaService } from '../src/app/module/consumer-scan/scan-quota.service';
 import { ConsumerActivityService } from '../src/app/module/consumer-activity/consumer-activity.service';
 
 describe('Consumer route validation and authorization', () => {
@@ -40,6 +41,7 @@ describe('Consumer route validation and authorization', () => {
         { provide: ConsumerProfileService, useValue: profile },
         { provide: ConsumerCigarService, useValue: cigars },
         { provide: ConsumerScanService, useValue: scan },
+        { provide: ScanQuotaService, useValue: new ScanQuotaService(100) },
         { provide: ConsumerActivityService, useValue: activity },
       ],
     }).compile();

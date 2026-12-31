@@ -21,6 +21,7 @@ import {
   UpdateRetailerLocationDto,
 } from './dto/retailer-location.dto';
 
+import { geocodeAddress } from '../../helpers/geocode';
 @Injectable()
 export class RetailerService {
   constructor(
@@ -49,6 +50,47 @@ export class RetailerService {
     );
     if (!retailer) throw new HttpException('Retailer not found', 404);
     return retailer;
+  }
+
+  // Stores rarely set GPS by hand, so derive it from the address when it
+  // is missing or the address changed. Failures leave the store unchanged.
+  private async ensureLocation(
+    retailer: RetailerDocument,
+    addressChanged = false,
+  ): Promise<RetailerDocument> {
+    if (retailer.location?.coordinates?.length === 2 && !addressChanged) {
+      return retailer;
+    }
+    const point = await geocodeAddress(retailer.address, retailer.city);
+    if (!point) return retailer;
+    const updated = await this.retailerModel.findByIdAndUpdate(
+      retailer._id,
+      {
+        $set: {
+          location: {
+            type: 'Point',
+            coordinates: [point.longitude, point.latitude],
+          },
+        },
+      },
+      { new: true },
+    );
+    return updated ?? retailer;
+  }
+
+  // Fills in coordinates for every store that has none yet.
+  async backfillMissingLocations() {
+    const missing = await this.retailerModel.find({
+      $or: [{ location: { $exists: false } }, { location: null }],
+    });
+    let located = 0;
+    for (const retailer of missing) {
+      const updated = await this.ensureLocation(retailer);
+      if (updated.location) located++;
+      // Nominatim allows one request per second.
+      await new Promise((resolve) => setTimeout(resolve, 1100));
+    }
+    return { checked: missing.length, located };
   }
 
   async nearby(dto: NearbyRetailersDto) {
@@ -85,6 +127,7 @@ export class RetailerService {
                 city: 1,
                 location: 1,
                 distance: 1,
+                participating: { $ne: ['$participating', false] },
               },
             },
           ],
@@ -128,6 +171,8 @@ export class RetailerService {
       { isRelailer: true },
       { new: true },
     );
+
+    await this.ensureLocation(retailer);
 
     await this.notifationService.notifyAdmin(
       'new_retailer_signup',
@@ -233,6 +278,11 @@ export class RetailerService {
       { new: true },
     );
     if (!retailer) throw new HttpException('Retailer not found', 404);
+    const located = await this.ensureLocation(
+      retailer,
+      updatePayload.address !== undefined || updatePayload.city !== undefined,
+    );
+    retailer.location = located.location;
 
     if (
       actor?.role === 'admin' &&
